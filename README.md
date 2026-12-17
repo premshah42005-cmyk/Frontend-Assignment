@@ -56,3 +56,34 @@ You may add fields if your design needs them; say which and why.
 - **Built page quality:** the live link works on phone and laptop, with real data and both themes.
 - **States and real data:** empty and overloaded states handled well.
 - **Consistency:** the same spacing, type sizes and colours throughout.
+- My Design Decisions
+
+1. What did you remove?
+
+- Removed unnecessary visual clutter and repetitive information.
+- Reduced visual noise to make important job details easier to identify.
+- Preserved all essential information from the original data.
+
+2. What did you group?
+
+- Grouped jobs by client, status, priority and assigned team members.
+- Added search and filters to make finding specific jobs easier.
+- Grouped overdue and blocked jobs in a dedicated attention section.
+
+3. What did you move and why?
+
+- Moved overdue and blocked jobs to the top of the dashboard.
+- Placed important summary metrics above the work table.
+- This helps users identify urgent work quickly without going through all 50 jobs.
+
+AI Tools Usage
+
+I used AI tools to assist with HTML, CSS and JavaScript development, UI improvements and debugging. I reviewed the implementation and tested the dashboard features.
+
+Live Website
+
+https://premshah42005-cmyk.github.io/Frontend-Assignment/
+
+GitHub Repository
+
+https://github.com/premshah42005-cmyk/Frontend-Assignment
