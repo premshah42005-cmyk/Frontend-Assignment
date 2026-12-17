@@ -6,11 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f7f8fc">
   <title>Workly — Production Workspace</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <div class="app-shell">
 
@@ -31,15 +34,22 @@
 
       <nav class="navigation">
         <p class="nav-heading">WORKSPACE</p>
+
         <button class="nav-link active" data-filter="all">
-          <span>▦</span> All work <span class="nav-count" id="nav-total">50</span>
+          <span>▦</span> All work
+          <span class="nav-count" id="nav-total">50</span>
         </button>
+
         <button class="nav-link" data-filter="overdue">
-          <span>◷</span> Overdue <span class="nav-count danger" id="nav-overdue">0</span>
+          <span>◷</span> Overdue
+          <span class="nav-count danger" id="nav-overdue">0</span>
         </button>
+
         <button class="nav-link" data-filter="blocked">
-          <span>⊘</span> Blocked <span class="nav-count warning" id="nav-blocked">0</span>
+          <span>⊘</span> Blocked
+          <span class="nav-count warning" id="nav-blocked">0</span>
         </button>
+
         <button class="nav-link" data-filter="done">
           <span>✓</span> Completed
         </button>
@@ -59,9 +69,14 @@
     </aside>
 
     <main class="main-content">
+
       <header class="topbar">
         <button class="mobile-menu" id="menu-toggle" aria-label="Open menu">☰</button>
-        <div class="breadcrumb">Workspace <span>/</span> <strong>All work</strong></div>
+
+        <div class="breadcrumb">
+          Workspace <span>/</span> <strong>All work</strong>
+        </div>
+
         <div class="top-actions">
           <span class="live-indicator">● Workspace live</span>
           <button class="icon-button" id="theme-toggle" aria-label="Toggle theme">☾</button>
@@ -69,12 +84,16 @@
       </header>
 
       <section class="page-content">
+
         <div class="page-heading">
           <div>
             <div class="eyebrow">PRODUCTION OVERVIEW</div>
             <h1>All work<span class="heading-period">.</span></h1>
-            <p class="page-description" id="subtitle">Your team's work, all in one place.</p>
+            <p class="page-description" id="subtitle">
+              Your team's work, all in one place.
+            </p>
           </div>
+
           <div class="date-chip">
             <span>◷</span>
             <span id="today-label">20 Nov 2026</span>
@@ -82,9 +101,11 @@
         </div>
 
         <section class="summary-grid" aria-label="Work summary">
+
           <article class="summary-card">
             <div class="summary-top">
-              <span>Total jobs</span><span class="metric-icon purple">▦</span>
+              <span>Total jobs</span>
+              <span class="metric-icon purple">▦</span>
             </div>
             <div class="metric-value" id="total-count">50</div>
             <div class="metric-caption">Across all clients</div>
@@ -92,7 +113,8 @@
 
           <article class="summary-card">
             <div class="summary-top">
-              <span>Overdue</span><span class="metric-icon red">◷</span>
+              <span>Overdue</span>
+              <span class="metric-icon red">◷</span>
             </div>
             <div class="metric-value" id="overdue-count">0</div>
             <div class="metric-caption danger-text">Needs immediate attention</div>
@@ -100,7 +122,8 @@
 
           <article class="summary-card">
             <div class="summary-top">
-              <span>Blocked</span><span class="metric-icon orange">⊘</span>
+              <span>Blocked</span>
+              <span class="metric-icon orange">⊘</span>
             </div>
             <div class="metric-value" id="blocked-count">0</div>
             <div class="metric-caption warning-text">Waiting to move forward</div>
@@ -108,11 +131,13 @@
 
           <article class="summary-card">
             <div class="summary-top">
-              <span>Completed</span><span class="metric-icon green">✓</span>
+              <span>Completed</span>
+              <span class="metric-icon green">✓</span>
             </div>
             <div class="metric-value" id="completed-count">0</div>
             <div class="metric-caption">Successfully delivered</div>
           </article>
+
         </section>
 
         <section class="attention-panel">
@@ -123,17 +148,20 @@
             </div>
             <span class="attention-note">Priority work</span>
           </div>
+
           <div class="attention-content" id="attention-list">
             Loading priority work...
           </div>
         </section>
 
         <section class="work-section">
+
           <div class="section-heading">
             <div>
               <h2>Work items</h2>
               <p>Track and manage every deliverable.</p>
             </div>
+
             <div class="state-preview">
               <label for="state-select">Preview state</label>
               <select id="state-select">
@@ -145,9 +173,14 @@
           </div>
 
           <div class="filter-toolbar">
+
             <div class="search-box">
               <span>⌕</span>
-              <input id="search-input" type="search" placeholder="Search jobs, clients, people...">
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Search jobs, clients, people..."
+              >
               <kbd>/</kbd>
             </div>
 
@@ -173,15 +206,17 @@
             </select>
 
             <button class="reset-button" id="reset-filters">Reset</button>
+
           </div>
 
           <div class="table-card">
+
             <div class="table-topbar">
               <div>
                 <strong>All deliverables</strong>
                 <span id="result-count">50 results</span>
               </div>
-              <span class="table-date">Sorted by priority & due date</span>
+              <span class="table-date">Sorted by priority &amp; due date</span>
             </div>
 
             <div class="table-scroll">
@@ -196,6 +231,7 @@
                     <th>DUE DATE</th>
                   </tr>
                 </thead>
+
                 <tbody id="rows"></tbody>
               </table>
             </div>
@@ -203,7 +239,9 @@
             <div class="empty-state" id="empty-state" hidden>
               <div class="empty-icon">⌕</div>
               <h3>No work found</h3>
-              <p>Try changing your search or filters to find what you're looking for.</p>
+              <p>
+                Try changing your search or filters to find what you're looking for.
+              </p>
               <button id="empty-reset">Clear all filters</button>
             </div>
 
@@ -211,6 +249,7 @@
               <span id="footer-count">Showing 50 jobs</span>
               <span>Powered by Workly <span class="footer-dot">●</span></span>
             </div>
+
           </div>
         </section>
 
@@ -218,6 +257,7 @@
           <span>© 2026 Workly Workspace</span>
           <span>Built for better workdays.</span>
         </footer>
+
       </section>
     </main>
   </div>
